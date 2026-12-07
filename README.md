@@ -7,7 +7,7 @@ It allows worlds to be generated locally while proving that every generated chun
 ## Core Pillars
 
 1.  **Deterministic**: Generate massive worlds locally from a seed and coordinate.
-2.  **Provable**: Every chunk comes with a cryptographic receipt (STARK proof).
+2.  **Provable**: Every chunk comes with a cryptographic receipt — a Poseidon commitment today, with STARK proving (Cairo/S-two) in progress. See `plan.md` for the verified state and the proving gates.
 3.  **Verifiable**: Clients and servers can verify world integrity without re-running the full generation.
 
 ## Technology Stack
